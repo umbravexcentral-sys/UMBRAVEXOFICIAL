@@ -1,0 +1,2 @@
+Coloque aqui os documentos do projeto PRONAC (PDF, DOCX, ZIP...).
+Depois cadastre cada arquivo no campo "docs" do PRONAC em content/projetos.js.
